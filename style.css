@@ -1,0 +1,595 @@
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f3ea;
+    color: #3b2a22;
+}
+
+section {
+    padding: 90px 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+    font-family: Georgia, serif;
+}
+
+span {
+    color: #b89b5e;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    background-color: rgba(59, 42, 34, 0.96);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: #f7f3ea !important;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.navbar-brand span {
+    color: #b89b5e;
+}
+
+.nav-link {
+    color: #f7f3ea !important;
+    margin-left: 25px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: #b89b5e !important;
+}
+
+.navbar-toggler {
+    background-color: #f7f3ea;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(40, 27, 22, 0.65),
+            rgba(40, 27, 22, 0.65)
+        ),
+        url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 10%;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.small-title {
+    color: #d8c7b5;
+    letter-spacing: 4px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #d8b875;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+
+/* ================= BUTTON ================= */
+
+.main-btn {
+    background-color: #b89b5e;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    margin-top: 15px;
+}
+
+.main-btn:hover {
+    background-color: #8f7544;
+    color: white;
+}
+
+
+/* ================= INTRO ================= */
+
+.intro-section {
+    background-color: #f7f3ea;
+}
+
+.section-label {
+    color: #9b7d47;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.intro-section h2,
+.about-section h2,
+.contact-section h2 {
+    font-size: 45px;
+    line-height: 1.2;
+}
+
+.intro-text {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #6b5a50;
+}
+
+
+/* ================= SECTION HEADING ================= */
+
+.section-heading {
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-size: 45px;
+    margin-top: 10px;
+}
+
+.section-heading p {
+    color: #77675d;
+}
+
+
+/* ================= FEATURED ================= */
+
+.featured-section {
+    background-color: #eee7db;
+}
+
+.food-card {
+    background-color: #fffdf8;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(59, 42, 34, 0.15);
+}
+
+.food-image {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+}
+
+.food-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.food-card:hover .food-image img {
+    transform: scale(1.08);
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #b89b5e;
+    padding: 7px 12px;
+    font-size: 10px;
+}
+
+.food-info {
+    padding: 25px;
+}
+
+.food-info h4 {
+    font-size: 24px;
+}
+
+.food-info p {
+    color: #75665d;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.food-info a {
+    text-decoration: none;
+    color: #8d7043;
+    font-size: 14px;
+}
+
+
+/* ================= GALLERY ================= */
+
+.gallery-section {
+    background-color: #f7f3ea;
+}
+
+.gallery-item {
+    height: 320px;
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 30px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(40, 27, 22, 0.9)
+    );
+
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay h4 {
+    margin-bottom: 5px;
+}
+
+.gallery-overlay p {
+    font-size: 13px;
+}
+
+.gallery-btn {
+    border: 1px solid #fff;
+    color: white;
+    font-size: 12px;
+}
+
+.gallery-btn:hover {
+    background-color: white;
+    color: #3b2a22;
+}
+
+
+/* ================= CATEGORIES ================= */
+
+.categories-section {
+    background-color: #eee7db;
+}
+
+.nav-pills .nav-link {
+    color: #3b2a22 !important;
+    background-color: transparent;
+    border: 1px solid #b89b5e;
+    margin: 5px;
+    border-radius: 0;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #3b2a22;
+    color: white !important;
+}
+
+.tab-content {
+    padding: 35px;
+    background-color: #f7f3ea;
+}
+
+.tab-content h4 {
+    margin-bottom: 15px;
+}
+
+.tab-content p {
+    color: #77675d;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about-section {
+    background-color: #34483b;
+    color: white;
+}
+
+.about-section .section-label {
+    color: #d8b875;
+}
+
+.about-section h2 {
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    color: #e5ddd3;
+    line-height: 1.8;
+}
+
+.about-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+.experience-section {
+    background-color: #f7f3ea;
+}
+
+.carousel-item img {
+    height: 550px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(40, 27, 22, 0.7);
+    padding: 25px;
+    bottom: 30px;
+}
+
+.carousel-caption h3 {
+    font-size: 30px;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-section {
+    background-color: #3b2a22;
+    color: white;
+}
+
+.contact-section .section-label {
+    color: #d8b875;
+}
+
+.contact-section h2 {
+    margin-bottom: 25px;
+}
+
+.contact-section p {
+    color: #dfd3c8;
+    line-height: 1.8;
+}
+
+.contact-info {
+    margin-top: 30px;
+}
+
+.contact-info p {
+    margin-bottom: 18px;
+}
+
+.contact-info i {
+    color: #b89b5e;
+    margin-right: 10px;
+}
+
+.form-control {
+    background-color: transparent;
+    border: 1px solid #8c776b;
+    border-radius: 0;
+    padding: 13px;
+    color: white;
+}
+
+.form-control:focus {
+    background-color: transparent;
+    color: white;
+    border-color: #b89b5e;
+    box-shadow: none;
+}
+
+.form-control::placeholder {
+    color: #b9aaa0;
+}
+
+form label {
+    margin-bottom: 8px;
+    color: #d8c7b5;
+}
+
+.light-btn {
+    background-color: #b89b5e;
+    color: white;
+    border-radius: 0;
+    padding: 12px 28px;
+}
+
+.light-btn:hover {
+    background-color: #d1b774;
+    color: white;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #291d18;
+    color: white;
+    padding: 50px 0 25px;
+}
+
+footer h3 {
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+footer h3 span {
+    color: #b89b5e;
+}
+
+footer p {
+    color: #b9aaa0;
+}
+
+.social-icons {
+    margin: 25px 0;
+}
+
+.social-icons a {
+    color: #f7f3ea;
+    font-size: 20px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #b89b5e;
+}
+
+footer hr {
+    border-color: #66534a;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+
+/* ================= MODAL ================= */
+
+.modal-content {
+    background-color: #f7f3ea;
+    border-radius: 0;
+}
+
+.modal-header {
+    border-bottom: 1px solid #d8c7b5;
+}
+
+.modal-title {
+    font-family: Georgia, serif;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 70px 0;
+    }
+
+    .hero {
+        min-height: 90vh;
+        padding: 100px 8%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .intro-section h2,
+    .about-section h2,
+    .contact-section h2,
+    .section-heading h2 {
+        font-size: 36px;
+    }
+
+    .about-image {
+        height: 350px;
+    }
+
+    .carousel-item img {
+        height: 400px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero {
+        padding: 100px 6%;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+
+    .food-image {
+        height: 220px;
+    }
+
+}
